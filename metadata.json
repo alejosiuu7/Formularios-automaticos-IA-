@@ -1,0 +1,5 @@
+{
+  "name": "Gemini PDF Auto-Filler",
+  "description": "Microservicio inteligente para el llenado automático de formularios PDF usando Gemini 3 Flash Preview y visión artificial.",
+  "requestFramePermissions": []
+}
